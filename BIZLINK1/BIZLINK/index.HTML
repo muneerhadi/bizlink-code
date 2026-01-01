@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- title-image-placeholder -->
+    <title>Bizlink-Home</title>
+
+    <link rel="stylesheet" href="CSS/Header.css" />
+    <link rel="stylesheet" href="CSS/home.CSS" />
+    <link rel="stylesheet" href="CSS/Footer.css" />
+    <link rel="stylesheet" href="CSS/dark&light-mode.css" />
+  </head>
+  <body>
+    <!-- header  -->
+    <!-- all page have same header -->
+    <header class="site-header">
+      <div class="container header-content">
+        <div class="logo">
+          <a href="index.HTML"><img src="images/logo.png" alt="logo" /></a>
+        </div>
+        <div class="main-nav-wrapper">
+          <nav class="main-nav" id="mainNav">
+            <ul>
+              <!-- make it active for showing -->
+              <li><a href="index.HTML" class="active">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="about.html">About</a></li>
+              <!-- make special li for contact button -->
+              <li class="contact-button">
+                <a href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </nav>
+          <!-- theme button -->
+          <button
+            class="theme-toggle-button"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <span class="sun-icon">☀️</span
+            ><span class="moon-icon" style="display: none">🌙</span>
+          </button>
+          <!-- button for moblie and it show only in moblie mode -->
+          <button
+            class="mobile-menu-trigger"
+            id="mobileMenuTrigger"
+            aria-label="Open menu"
+            style="border: none; background: none"
+          >
+            <!-- style-here-is-comfortable-then-css  -->
+            <!-- the code of button icon -->
+            &#9776;
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- main part content -->
+    <main>
+      <section class="hero-section">
+        <!-- in evey part we add scroll-animate class for scrolling animation -->
+        <div class="container hero-content scroll-animate">
+          <h1>Innovate. Connect. <span class="highlight">Thrive.</span></h1>
+          <p>
+            BizLink is your strategic partner for cutting-edge medical & IT
+            equipment, seamless global trade, and transformative business
+            consultancy. Let's build your future, together.
+          </p>
+          <a href="contact.html" class="hero-cta">Contact Us Today</a>
+        </div>
+      </section>
+
+      <!-- services part content  -->
+
+      <section class="content-section" id="services">
+        <div class="container">
+          <h2 class="section-title scroll-animate">Our Integrated Services</h2>
+          <p class="section-subtitle scroll-animate">
+            Tailored solutions designed to empower your business across critical
+            operational areas. We deliver excellence and innovation in every
+            service.
+          </p>
+          <!-- service part cards -->
+
+          <div class="services-grid">
+            <div class="service-card scroll-animate">
+              <!-- icon from fontawesome icons -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                <path
+                  d="M184 48l144 0c4.4 0 8 3.6 8 8l0 40L176 96l0-40c0-4.4 3.6-8 8-8zm-56 8l0 40L64 96C28.7 96 0 124.7 0 160L0 416c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-256c0-35.3-28.7-64-64-64l-64 0 0-40c0-30.9-25.1-56-56-56L184 0c-30.9 0-56 25.1-56 56zm96 152c0-8.8 7.2-16 16-16l32 0c8.8 0 16 7.2 16 16l0 48 48 0c8.8 0 16 7.2 16 16l0 32c0 8.8-7.2 16-16 16l-48 0 0 48c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-48-48 0c-8.8 0-16-7.2-16-16l0-32c0-8.8 7.2-16 16-16l48 0 0-48z"
+                />
+              </svg>
+              <h3>Medical Equipment</h3>
+              <p>
+                Supplying advanced, reliable medical devices and technologies to
+                enhance healthcare delivery and patient outcomes.
+              </p>
+            </div>
+            <div class="service-card scroll-animate">
+              <!-- icon from fontawesome icons -->
+
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512">
+                <path
+                  d="M384 96l0 224L64 320 64 96l320 0zM64 32C28.7 32 0 60.7 0 96L0 320c0 35.3 28.7 64 64 64l117.3 0-10.7 32L96 416c-17.7 0-32 14.3-32 32s14.3 32 32 32l256 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-74.7 0-10.7-32L384 384c35.3 0 64-28.7 64-64l0-224c0-35.3-28.7-64-64-64L64 32zm464 0c-26.5 0-48 21.5-48 48l0 352c0 26.5 21.5 48 48 48l64 0c26.5 0 48-21.5 48-48l0-352c0-26.5-21.5-48-48-48l-64 0zm16 64l32 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16s7.2-16 16-16zm-16 80c0-8.8 7.2-16 16-16l32 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16zm32 160a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"
+                />
+              </svg>
+              <h3>IT Equipment & Solutions</h3>
+              <p>
+                Delivering robust IT infrastructure, cutting-edge hardware, and
+                bespoke software solutions to drive your digital transformation.
+              </p>
+            </div>
+            <div class="service-card scroll-animate">
+              <!-- icon from fontawesome icons -->
+
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512">
+                <path
+                  d="M200 0c-30.6 0-56 54.7-56 86.1l0 106.5L7.8 274.3C2.9 277.2 0 282.4 0 288l0 64c0 5.1 2.4 9.8 6.4 12.8s9.3 3.9 14.1 2.5l123.4-37 0 81.2-50 40c-3.8 3-6 7.6-6 12.5l0 32c0 5.1 2.5 10 6.6 13s9.5 3.8 14.4 2.2L200 480.9 290.4 511c-1.6-4.7-2.4-9.8-2.4-15l0-32.6c-18.2-10.5-30.7-29.7-31.9-51.8l-.1-.1 0-3.5 0-82.5L256 184l0-1.1s0 0 0 0l0-96.9C256 54.7 231.5 0 200 0zm88 176l0 224c0 20.9 13.4 38.7 32 45.3l0 42.7c0 13.3 10.7 24 24 24l16 0c13.3 0 24-10.7 24-24l0-40 160 0 0 40c0 13.3 10.7 24 24 24l16 0c13.3 0 24-10.7 24-24l0-42.7c18.6-6.6 32-24.4 32-45.3l0-224c0-26.5-21.5-48-48-48l-256 0c-26.5 0-48 21.5-48 48zm79.8 78.7c3.3-8.7 11.2-14.7 20.5-14.7l151.4 0c9.2 0 17.2 6 20.5 14.7L576 304l-224 0 15.8-49.3zM568 352a24 24 0 1 1 0 48 24 24 0 1 1 0-48zM336 376a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"
+                />
+              </svg>
+              <h3>Import / Export</h3>
+              <p>
+                Streamlining global trade with expert logistics, compliance
+                management, and market access for your import/export needs.
+              </p>
+            </div>
+            <div class="service-card scroll-animate">
+              <!-- icon from fontawesome icons -->
+
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                <path
+                  d="M272 384c9.6-31.9 29.5-59.1 49.2-86.2c0 0 0 0 0 0c5.2-7.1 10.4-14.2 15.4-21.4c19.8-28.5 31.4-63 31.4-100.3C368 78.8 289.2 0 192 0S16 78.8 16 176c0 37.3 11.6 71.9 31.4 100.3c5 7.2 10.2 14.3 15.4 21.4c0 0 0 0 0 0c19.8 27.1 39.7 54.4 49.2 86.2l160 0zM192 512c44.2 0 80-35.8 80-80l0-16-160 0 0 16c0 44.2 35.8 80 80 80zM112 176c0 8.8-7.2 16-16 16s-16-7.2-16-16c0-61.9 50.1-112 112-112c8.8 0 16 7.2 16 16s-7.2 16-16 16c-44.2 0-80 35.8-80 80z"
+                />
+              </svg>
+              <h3>Business Consultancy</h3>
+              <p>
+                Strategic insights and actionable advice to optimize
+                performance, navigate market complexities, and achieve
+                sustainable growth.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- products part content -->
+      <section class="content-section" id="products">
+        <div class="container">
+          <h2 class="section-title scroll-animate">Featured Products</h2>
+          <p class="section-subtitle scroll-animate">
+            Explore our curated selection of high-quality equipment and
+            solutions, designed for performance and reliability.
+          </p>
+          <div class="products-grid">
+            <div class="product-card scroll-animate">
+              <div class="product-image-placeholder">image</div>
+              <div class="product-info">
+                <h4>Scanner</h4>
+                <p>
+                  Revolutionary medical imaging with AI-powered analysis for
+                  unparalleled precision and speed in diagnostics.
+                </p>
+                <!-- every card have for more information button -->
+                <a href="products.html" class="btn-details">Learn More</a>
+              </div>
+            </div>
+            <div class="product-card scroll-animate">
+              <div class="product-image-placeholder">image</div>
+              <div class="product-info">
+                <h4>Server</h4>
+                <p>
+                  Highly scalable and secure IT infrastructure, ensuring
+                  business continuity and peak performance.
+                </p>
+                <a href="products.html" class="btn-details">Learn More</a>
+              </div>
+            </div>
+            <div class="product-card scroll-animate">
+              <div class="product-image-placeholder">TerraPack EcoShip</div>
+              <div class="product-info">
+                <h4>Eco-</h4>
+                <p>
+                  Sustainable, durable, and customizable packaging solutions for
+                  responsible global shipping and logistics.
+                </p>
+                <a href="products.html" class="btn-details">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <!-- btn for all product -->
+          <a href="products.html" class="section-cta-button scroll-animate"
+            >View All Products</a
+          >
+        </div>
+      </section>
+
+      <!-- why should choose us part contents  -->
+      <section class="content-section" id="why-choose-us">
+        <div class="container">
+          <h2 class="section-title scroll-animate">The BizLink Advantage</h2>
+          <p class="section-subtitle scroll-animate">
+            Discover why leading businesses choose BizLink as their trusted
+            partner for growth and innovation.
+          </p>
+          <div class="choose-us-grid">
+            <div class="choose-us-item scroll-animate">
+              <!-- icon from fontawesome icons -->
+
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                <path
+                  d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM385 215c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-71-71L280 392c0 13.3-10.7 24-24 24s-24-10.7-24-24l0-214.1-71 71c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9L239 103c9.4-9.4 24.6-9.4 33.9 0L385 215z"
+                />
+              </svg>
+              <h4>Uncompromising Quality</h4>
+              <p>
+                We deliver excellence through rigorously tested products and
+                meticulously planned services, ensuring superior performance.
+              </p>
+            </div>
+            <div class="choose-us-item scroll-animate">
+              <!-- icon from fontawesome icons -->
+
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                <path
+                  d="M64 64C28.7 64 0 92.7 0 128L0 384c0 35.3 28.7 64 64 64l448 0c35.3 0 64-28.7 64-64l0-256c0-35.3-28.7-64-64-64L64 64zm64 320l-64 0 0-64c35.3 0 64 28.7 64 64zM64 192l0-64 64 0c0 35.3-28.7 64-64 64zM448 384c0-35.3 28.7-64 64-64l0 64-64 0zm64-192c-35.3 0-64-28.7-64-64l64 0 0 64zM288 160a96 96 0 1 1 0 192 96 96 0 1 1 0-192z"
+                />
+              </svg>
+              <h4>Strategic Value</h4>
+              <p>
+                Competitive pricing meets exceptional quality, providing
+                cost-effective solutions that maximize your return on
+                investment.
+              </p>
+            </div>
+            <div class="choose-us-item scroll-animate">
+              <!-- icon from fontawesome icons -->
+
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                <path
+                  d="M0 64C0 28.7 28.7 0 64 0L224 0l0 128c0 17.7 14.3 32 32 32l128 0 0 38.6C310.1 219.5 256 287.4 256 368c0 59.1 29.1 111.3 73.7 143.3c-3.2 .5-6.4 .7-9.7 .7L64 512c-35.3 0-64-28.7-64-64L0 64zm384 64l-128 0L256 0 384 128zM288 368a144 144 0 1 1 288 0 144 144 0 1 1 -288 0zm211.3-43.3c-6.2-6.2-16.4-6.2-22.6 0L416 385.4l-28.7-28.7c-6.2-6.2-16.4-6.2-22.6 0s-6.2 16.4 0 22.6l40 40c6.2 6.2 16.4 6.2 22.6 0l72-72c6.2-6.2 6.2-16.4 0-22.6z"
+                />
+              </svg>
+              <h4>Dedicated Support</h4>
+              <p>
+                Comprehensive warranties and responsive, expert support ensure
+                your peace of mind and continuous operational success.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- experience -->
+
+      <section class="experience-section scroll-animate">
+        <div class="container">
+          <h2 class="section-title">23 Years of Proven Expertise</h2>
+          <p class="section-subtitle">
+            Leveraging over a decade of industry leadership to deliver
+            innovative solutions and foster lasting partnerships. Your success
+            is our legacy.
+          </p>
+          <!-- btn for project page -->
+          <a href="projects.html" class="btn-main">Explore Our Projects</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <!-- all page same footer -->
+    
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <h5 class="footer-title">Get In Touch</h5>
+            <p>
+              <strong>Office</strong>:
+              <a
+                href="https://maps.google.com/maps?q=25.278570, 55.309055&t=&z=19&ie=UTF8&iwloc=&output=embed"
+              >
+                M-07 MRMS Building Suq-Alkabir, Bur Dubai, P.O. Box 376624,
+                UAE</a
+              >
+            </p>
+            <p>
+              <strong>Email</strong>:
+              <a href="info@bizlink.ae"> info@bizlink.ae</a>
+            </p>
+            <p>
+              <strong>Tel</strong>:
+              <a href="tel:+971 (0) 4 327 3710"> +971 (0) 4 327 3710</a>
+            </p>
+            <p>
+              <strong>Fax</strong>:
+              <a href="fax:+971 (0) 4 327 3702"> +971 (0) 4 327 3702</a>
+            </p>
+          </div>
+          <div class="footer-column">
+            <h5 class="footer-title">Connect</h5>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook">
+                <!-- icon from fontawesome icons -->
+                <svg id="fb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                  <path
+                    d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64h98.2V334.2H109.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H255V480H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64z"
+                  /></svg
+              ></a>
+              <a href="#" aria-label="Twitter">
+                <!-- icon from fontawesome icons -->
+                <svg id="x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                  <path
+                    d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zm297.1 84L257.3 234.6 379.4 396H283.8L209 298.1 123.3 396H75.8l111-126.9L69.7 116h98l67.7 89.5L313.6 116h47.5zM323.3 367.6L153.4 142.9H125.1L296.9 367.6h26.3z"
+                  /></svg
+              ></a>
+              <a href="#" aria-label="LinkedIn">
+                <!-- icon from fontawesome icons -->
+                <svg id="lk" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                  <path
+                    d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"
+                  /></svg
+              ></a>
+              <a href="#" aria-label="Instagram">
+                <!-- icon from fontawesome icons -->
+                <svg id="insta" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                  <path
+                    d="M194.4 211.7a53.3 53.3 0 1 0 59.3 88.7 53.3 53.3 0 1 0 -59.3-88.7zm142.3-68.4c-5.2-5.2-11.5-9.3-18.4-12c-18.1-7.1-57.6-6.8-83.1-6.5c-4.1 0-7.9 .1-11.2 .1c-3.3 0-7.2 0-11.4-.1c-25.5-.3-64.8-.7-82.9 6.5c-6.9 2.7-13.1 6.8-18.4 12s-9.3 11.5-12 18.4c-7.1 18.1-6.7 57.7-6.5 83.2c0 4.1 .1 7.9 .1 11.1s0 7-.1 11.1c-.2 25.5-.6 65.1 6.5 83.2c2.7 6.9 6.8 13.1 12 18.4s11.5 9.3 18.4 12c18.1 7.1 57.6 6.8 83.1 6.5c4.1 0 7.9-.1 11.2-.1c3.3 0 7.2 0 11.4 .1c25.5 .3 64.8 .7 82.9-6.5c6.9-2.7 13.1-6.8 18.4-12s9.3-11.5 12-18.4c7.2-18 6.8-57.4 6.5-83c0-4.2-.1-8.1-.1-11.4s0-7.1 .1-11.4c.3-25.5 .7-64.9-6.5-83l0 0c-2.7-6.9-6.8-13.1-12-18.4zm-67.1 44.5A82 82 0 1 1 178.4 324.2a82 82 0 1 1 91.1-136.4zm29.2-1.3c-3.1-2.1-5.6-5.1-7.1-8.6s-1.8-7.3-1.1-11.1s2.6-7.1 5.2-9.8s6.1-4.5 9.8-5.2s7.6-.4 11.1 1.1s6.5 3.9 8.6 7s3.2 6.8 3.2 10.6c0 2.5-.5 5-1.4 7.3s-2.4 4.4-4.1 6.2s-3.9 3.2-6.2 4.2s-4.8 1.5-7.3 1.5l0 0c-3.8 0-7.5-1.1-10.6-3.2zM448 96c0-35.3-28.7-64-64-64H64C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96zM357 389c-18.7 18.7-41.4 24.6-67 25.9c-26.4 1.5-105.6 1.5-132 0c-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132c1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0c25.6 1.3 48.3 7.1 67 25.8s24.6 41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9c-1.3 25.6-7.1 48.3-25.8 67z"
+                  /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+        <!-- the last thing in footer -->
+        <div class="footer-bottom">
+          <p>
+            <!-- use js for the year update -->
+            &copy; <span id="currentYear"></span> BizLink Global. All Rights
+            Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!-- link js in last -->
+    <!-- all html pages is linked to this js file for dark and light mode and moblie btn and more....  -->
+
+    <script src="JS/genral.js"></script>
+  </body>
+</html>

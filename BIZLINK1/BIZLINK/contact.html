@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bizlink-Contact</title>
+    <!-- title img placeholder -->
+    <link rel="stylesheet" href="CSS/Header.css" />
+    <link rel="stylesheet" href="CSS/contact.css" />
+    <!-- linked for responsive -->
+    <link rel="stylesheet" href="CSS/home.CSS" />
+    <link rel="stylesheet" href="CSS/dark&light-mode.css" />
+  </head>
+  <body>
+    <!-- same header  -->
+    <!-- header -->
+    <header class="site-header">
+      <div class="container header-content">
+        <div class="logo">
+          <a href="index.HTML"><img src="images/logo.png" alt="logo" /></a>
+        </div>
+        <div class="main-nav-wrapper">
+          <nav class="main-nav" id="mainNav">
+            <ul>
+              <li><a href="index.HTML">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="about.html">About</a></li>
+              <li class="contact-button">
+                <a href="contact.html" class="active">Contact</a>
+              </li>
+            </ul>
+          </nav>
+          <button
+            class="theme-toggle-button"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <span class="sun-icon">☀️</span
+            ><span class="moon-icon" style="display: none">🌙</span>
+          </button>
+          <button
+            class="mobile-menu-trigger"
+            id="mobileMenuTrigger"
+            aria-label="Open menu"
+            style="border: none; background: none"
+          >
+            &#9776;
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- main content -->
+    <!-- add scroll-animate class for scroll animation -->
+    <main>
+      <section class="page-hero scroll-animate">
+        <div class="container">
+          <h1>Get In Touch</h1>
+          <p>
+            We're here to help and answer any question you might have. We look
+            forward to hearing from you!
+          </p>
+        </div>
+      </section>
+      <!-- contact info section -->
+      <section class="contact-section-layout container">
+        <div class="contact-info-block scroll-animate">
+          <h2>Contact Information</h2>
+          <div class="contact-item">
+            <!-- fontawesome icon -->
+            <svg
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+              ></path>
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+              ></path>
+            </svg>
+            <div class="contact-item-content">
+              <h3>Our Office Address</h3>
+              <p>
+                M-07 MRMS Building Suq-Alkabir, Bur Dubai, P.O. Box 376624, UAE
+              </p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <svg
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+              ></path>
+            </svg>
+            <div class="contact-item-content">
+              <h3>Email Us</h3>
+              <p>
+                <a href="info@bizlink.ae"
+                  > info@bizlink.ae</a
+                >
+              </p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <svg
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.308 1.155a11.034 11.034 0 005.656 5.656l1.155-2.308a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+              ></path>
+            </svg>
+            <div class="contact-item-content">
+              <h3>Call Us</h3>
+              <p>Tel: <a href="tel:+971 (0) 4 327 3710">+971 (0) 4 327 3710</a></p>
+              <p>Fax: <a href="fax:+971 (0) 4 327 3702">+971 (0) 4 327 3702</a></p>
+            </div>
+          </div>
+          <!-- media links section -->
+          <!-- icon need little work -->
+          <div class="social-links-contact">
+            <h3>Follow Us</h3>
+            <a href="#" aria-label="Facebook" 
+              ><svg id="fb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                <path
+                  d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64h98.2V334.2H109.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H255V480H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64z"
+                /></svg
+            ></a>
+            <a href="#" aria-label="Twitter"
+              ><svg id="x" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                <path
+                  d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zm297.1 84L257.3 234.6 379.4 396H283.8L209 298.1 123.3 396H75.8l111-126.9L69.7 116h98l67.7 89.5L313.6 116h47.5zM323.3 367.6L153.4 142.9H125.1L296.9 367.6h26.3z"
+                /></svg
+            ></a>
+            <a href="#" aria-label="LinkedIn"
+              ><svg id="LNK" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                <path
+                  d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"
+                /></svg
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><svg id="insta" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                <path
+                  d="M194.4 211.7a53.3 53.3 0 1 0 59.3 88.7 53.3 53.3 0 1 0 -59.3-88.7zm142.3-68.4c-5.2-5.2-11.5-9.3-18.4-12c-18.1-7.1-57.6-6.8-83.1-6.5c-4.1 0-7.9 .1-11.2 .1c-3.3 0-7.2 0-11.4-.1c-25.5-.3-64.8-.7-82.9 6.5c-6.9 2.7-13.1 6.8-18.4 12s-9.3 11.5-12 18.4c-7.1 18.1-6.7 57.7-6.5 83.2c0 4.1 .1 7.9 .1 11.1s0 7-.1 11.1c-.2 25.5-.6 65.1 6.5 83.2c2.7 6.9 6.8 13.1 12 18.4s11.5 9.3 18.4 12c18.1 7.1 57.6 6.8 83.1 6.5c4.1 0 7.9-.1 11.2-.1c3.3 0 7.2 0 11.4 .1c25.5 .3 64.8 .7 82.9-6.5c6.9-2.7 13.1-6.8 18.4-12s9.3-11.5 12-18.4c7.2-18 6.8-57.4 6.5-83c0-4.2-.1-8.1-.1-11.4s0-7.1 .1-11.4c.3-25.5 .7-64.9-6.5-83l0 0c-2.7-6.9-6.8-13.1-12-18.4zm-67.1 44.5A82 82 0 1 1 178.4 324.2a82 82 0 1 1 91.1-136.4zm29.2-1.3c-3.1-2.1-5.6-5.1-7.1-8.6s-1.8-7.3-1.1-11.1s2.6-7.1 5.2-9.8s6.1-4.5 9.8-5.2s7.6-.4 11.1 1.1s6.5 3.9 8.6 7s3.2 6.8 3.2 10.6c0 2.5-.5 5-1.4 7.3s-2.4 4.4-4.1 6.2s-3.9 3.2-6.2 4.2s-4.8 1.5-7.3 1.5l0 0c-3.8 0-7.5-1.1-10.6-3.2zM448 96c0-35.3-28.7-64-64-64H64C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96zM357 389c-18.7 18.7-41.4 24.6-67 25.9c-26.4 1.5-105.6 1.5-132 0c-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132c1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0c25.6 1.3 48.3 7.1 67 25.8s24.6 41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9c-1.3 25.6-7.1 48.3-25.8 67z"
+                /></svg
+            ></a>
+          </div>
+        </div>
+
+        <!-- message section -->
+        <div
+          class="contact-form-block scroll-animate"
+          style="animation-delay: 0.1s"
+        >
+          <h2>Send Us a Message</h2>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="submit-button">Send Message</button>
+            <div id="form-status"></div>
+          </form>
+        </div>
+      </section>
+
+      <!-- map sectin -->
+      <section
+        class="map-section container scroll-animate"
+        style="animation-delay: 0.2s"
+      >
+        <div class="map-container">
+          <iframe
+            src="https://maps.google.com/maps?q=25.278570, 55.309055&t=&z=19&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          >
+          </iframe>
+        </div>
+      </section>
+    </main>
+    <!-- footer -->
+    <!-- no need for media links -->
+
+    <footer class="site-footer">
+      <div class="footer-bottom">
+        <!-- year updater by js -->
+        <p>
+          &copy; <span id="currentYear"></span> BizLink Global. All Rights
+          Reserved.
+        </p>
+      </div>
+    </footer>
+    <!-- linked for theme and moblie btn and more... -->
+    <script src="JS/genral.js"></script>
+    <!-- linked for form vildtion and submit -->
+    <script src="JS/contact.js"></script>
+  </body>
+</html>

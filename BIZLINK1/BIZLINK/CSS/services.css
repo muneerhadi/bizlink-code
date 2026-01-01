@@ -1,0 +1,181 @@
+/* main content */
+/* all var located in dark css file */
+.page-hero {
+  background: linear-gradient(
+    120deg,
+    var(--accent-primary) 0%,
+    color-mix(in srgb, var(--accent-primary) 70%, var(--accent-secondary)) 100%
+  );
+  color: white;
+  padding: 4rem 0;
+  text-align: center;
+}
+.page-hero h1 {
+  font-family: var(--font-primary);
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.page-hero p {
+  font-family: var(--font-secondary);
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  opacity: 0.85;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* services sections info */
+.service-detail-section {
+  padding: 4rem 0;
+}
+.service-entry {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  margin-bottom: 3rem;
+  padding: 2.5rem;
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start; 
+  border: 1px solid var(--border-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-entry:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 10px 28px rgba(0, 50, 100, 0.1);
+  html.dark & {
+    box-shadow: 0px 10px 28px rgba(0, 0, 0, 0.25);
+  }
+}
+
+.service-icon-container {
+  flex-shrink: 0;
+  width: 80px; 
+  height: 80px;
+  background-color: color-mix(
+    in srgb,
+    var(--accent-primary) 15%,
+    transparent
+  );
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.service-icon-container svg {
+  height: 40px;
+  fill: var(--accent-primary);
+}
+
+.service-content h2 {
+  font-family: var(--font-primary);
+  font-size: clamp(1.8rem, 3vw, 2.2rem);
+  font-weight: 600;
+  color: var(--accent-primary);
+  margin-bottom: 1rem;
+}
+.service-content .intro-paragraph {
+  font-family: var(--font-secondary);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+.service-content .details p {
+  font-family: var(--font-secondary);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+.service-content .key-features {
+  margin-top: 1.5rem;
+  padding-left: 1.5rem;
+}
+.service-content .key-features li {
+  font-family: var(--font-secondary);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+  position: relative;
+  padding-left: 1.2rem; 
+}
+.service-content .key-features li::before {
+  content: "✓"; 
+  color: var(--accent-secondary);
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+/* simple div styles */
+.cta-section {
+  background-color: var(--accent-primary);
+  padding: 4rem 0;
+  text-align: center;
+  color: white;
+}
+.cta-section h2 {
+  font-family: var(--font-primary);
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.cta-section p {
+  font-family: var(--font-secondary);
+  font-size: clamp(1rem, 2vw, 1.1rem);
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0.9;
+}
+.cta-button {
+  background-color: var(--accent-secondary);
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.cta-button:hover {
+  background-color: color-mix(in srgb, var(--accent-secondary) 85%, black);
+  transform: translateY(-3px) scale(1.05);
+}
+
+/* responsive styles but need little more work */
+
+@media (max-width: 768px) {
+  .service-entry {
+    flex-direction: column;
+    align-items: center; 
+    text-align: center;
+    padding: 2rem;
+  }
+  .service-icon-container {
+    margin-bottom: 1.5rem;
+  }
+  .service-content h2 {
+    font-size: 1.8rem;
+  }
+  .service-content .key-features {
+    padding-left: 0;
+    text-align: left;
+  } 
+  .service-content .key-features li {
+    padding-left: 1.5rem;
+  } 
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .footer-column .footer-title {
+    margin-top: 1rem;
+  }
+  .social-links {
+    text-align: center;
+  }
+}

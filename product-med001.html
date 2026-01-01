@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Precision MRI Scanner - BizLink Global</title>
+    <style>
+      /* Reuse the exact same CSS from the main Products page above - paste it here for self-containment */
+      /* [Insert all CSS from the Products page here - header, hero, cards, footer, responsive, etc.] */
+      /* For brevity, I'm not repeating it, but copy it directly into this file. */
+
+      /* Additional styles for detail page */
+      .product-detail-hero {
+        background: linear-gradient(
+          135deg,
+          var(--accent-primary),
+          color-mix(in srgb, var(--accent-primary) 80%, var(--accent-secondary))
+        );
+        color: white;
+        padding: 4rem 0;
+        text-align: center;
+      }
+      .product-detail-hero h1 {
+        font-size: clamp(2.5rem, 5vw, 3.5rem);
+        margin-bottom: 0.5rem;
+        color: black;
+      }
+      .product-detail-hero p {
+        font-size: clamp(1rem, 2vw, 1.2rem);
+        opacity: 0.9;
+        color: black;
+      }
+      .detail-content {
+        padding: 4rem 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+      }
+      .detail-image {
+        height: 500px;
+        background: linear-gradient(
+          135deg,
+          var(--accent-primary),
+          color-mix(in srgb, var(--accent-primary) 80%, var(--accent-secondary))
+        );
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.5rem;
+        text-align: center;
+      }
+      .detail-info h2 {
+        font-size: 2.5rem;
+        color: var(--accent-primary);
+        margin-bottom: 1rem;
+      }
+      .detail-info .category {
+        font-size: 0.9rem;
+        color: var(--accent-secondary);
+        text-transform: uppercase;
+        margin-bottom: 1rem;
+      }
+      .detail-info p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        margin-bottom: 1.5rem;
+      }
+      .specs-list {
+        list-style: none;
+        padding: 0;
+      }
+      .specs-list li {
+        padding: 0.75rem 0;
+        border-bottom: 1px solid var(--border-color);
+        display: flex;
+        justify-content: space-between;
+      }
+      .specs-list strong {
+        color: var(--text-primary);
+      }
+      .cta-detail {
+        background: var(--accent-secondary);
+        color: white;
+        padding: 1rem 2rem;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        margin-top: 2rem;
+        display: inline-block;
+      }
+      .cta-detail:hover {
+        background: color-mix(in srgb, var(--accent-secondary) 80%, black);
+      }
+
+      @media (max-width: 768px) {
+        .detail-content {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+        .detail-image {
+          height: 300px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Reuse the exact same header from the Products page -->
+     <header class="site-header">
+      <div class="container header-content">
+        <div class="logo">
+          <a href="index.html">Biz<span>Link</span></a>
+        </div>
+        <div class="main-nav-wrapper">
+          <nav class="main-nav" id="mainNav">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="products.html" class="active">Products</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="about.html">About</a></li>
+              <li class="contact-button"><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <button
+            class="theme-toggle-button"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <span class="sun-icon">☀️</span
+            ><span class="moon-icon" style="display: none">🌙</span>
+          </button>
+          <button
+            class="mobile-menu-trigger"
+            id="mobileMenuTrigger"
+            aria-label="Open menu"
+          >
+            &#9776;
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="product-detail-hero">
+        <div class="container">
+          <h1>Precision MRI Scanner Z-5000</h1>
+          <p>
+            Advanced imaging technology for superior diagnostics. Discover the
+            features that make this our flagship medical device.
+          </p>
+        </div>
+      </section>
+
+      <section class="detail-content container">
+        <div class="detail-image">
+          High-Res MRI Scanner Image (Replace with actual
+          <img src="toby-elliott-wMr41_LZp0k-unsplash.jpg" alt="Precision MRI Scanner Z-5000" height="500px" />)
+        </div>
+        <div class="detail-info">
+          <span class="category">Medical Equipment</span>
+          <h2>Overview</h2>
+          <p>
+            The Precision MRI Scanner Z-5000 represents the pinnacle of
+            diagnostic imaging technology. With its 3T magnetic field strength
+            and AI-enhanced image processing, it delivers unparalleled clarity
+            and speed for a wide range of medical applications, from neurology
+            to oncology. Designed for high-volume clinics, it ensures patient
+            comfort with open-bore design and quiet operation.
+          </p>
+          <p>
+            Key benefits include reduced scan times by up to 40%, lower
+            maintenance costs, and seamless integration with hospital PACS
+            systems. Ideal for hospitals and diagnostic centers seeking
+            reliability and precision.
+          </p>
+          <ul class="specs-list">
+            <li><strong>Field Strength:</strong> <span>3 Tesla</span></li>
+            <li>
+              <strong>Scan Time:</strong>
+              <span>Under 15 minutes for full body</span>
+            </li>
+            <li>
+              <strong>Resolution:</strong> <span>Up to 0.5mm voxel size</span>
+            </li>
+            <li><strong>Dimensions:</strong> <span>2.5m x 2m x 1.8m</span></li>
+            <li><strong>Weight:</strong> <span>4,500 kg</span></li>
+            <li>
+              <strong>Warranty:</strong> <span>5 years comprehensive</span>
+            </li>
+            <li>
+              <strong>Price Range:</strong> <span>Contact for quote</span>
+            </li>
+          </ul>
+          <a
+            href="contact.html"
+            class="cta-detail"
+            aria-label="Request quote for Precision MRI Scanner"
+            >Request Quote</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Reuse the exact same footer from the Products page -->
+    <footer class="site-footer">
+      <!-- [Insert footer HTML from Products page] -->
+    </footer>
+
+    <script>
+      // Reuse the exact same JS from the Products page (theme toggle, mobile menu, footer year, scroll animations)
+      // [Insert JS from Products page]
+    </script>
+  </body>
+</html>

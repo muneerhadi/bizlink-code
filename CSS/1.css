@@ -1,0 +1,111 @@
+
+      .product-detail-hero {
+  background: linear-gradient(
+    120deg,
+    var(--accent-primary) 0%,
+    color-mix(in srgb, var(--accent-primary) 70%, var(--accent-secondary)) 100%
+  );
+  color: white;
+  padding: 4rem 0;
+  text-align: center;
+        ;
+
+      }
+      .product-detail-hero h1 {
+        font-size: clamp(2.5rem, 5vw, 3.5rem);
+        margin-bottom: 0.5rem;
+      }
+      .product-detail-hero p {
+        font-size: clamp(1rem, 2vw, 1.2rem);
+        opacity: 0.9;
+      }
+      .detail-content {
+        padding: 4rem 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+      }
+      .detail-image {
+        height: 500px;
+        background: linear-gradient(
+          135deg,
+          var(--accent-primary),
+          color-mix(in srgb, var(--accent-primary) 80%, var(--accent-secondary))
+        );
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.5rem;
+        text-align: center;
+      }
+      .detail-info h2 {
+        font-size: 2.5rem;
+        color: var(--accent-primary);
+        margin-bottom: 1rem;
+      }
+      .detail-info .category {
+        font-size: 0.9rem;
+        color: var(--accent-secondary);
+        text-transform: uppercase;
+        margin-bottom: 1rem;
+      }
+      .detail-info p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        margin-bottom: 1.5rem;
+      }
+      .specs-list {
+        list-style: none;
+        padding: 0;
+      }
+      .specs-list li {
+        padding: 0.75rem 0;
+        border-bottom: 1px solid var(--border-color);
+        display: flex;
+        justify-content: space-between;
+      }
+      .specs-list strong {
+        color: var(--text-primary);
+      }
+      .cta-detail {
+        background: var(--accent-secondary);
+        color: white;
+        padding: 1rem 2rem;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        margin-top: 2rem;
+        display: inline-block;
+      }
+      .cta-detail:hover {
+        background: color-mix(in srgb, var(--accent-secondary) 80%, black);
+      }
+
+      @media (max-width: 1080px) {
+        .detail-content {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+        .detail-image {
+          height: 400px;
+          width: 643px;
+        }
+        .detail-info p {
+            margin-right: 0.5rem;
+        }
+      }
+       @media (max-width: 600px) {
+        .detail-content {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+        .detail-image {
+          height: 200px;
+          width: 343px;
+        }
+        .detail-info p {
+            margin-right: 0.5rem;
+        }
+      }
